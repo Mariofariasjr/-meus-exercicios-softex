@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo {
+    color: #1e90ff;
+    text-align: center;
+    font-size: 2.5em;
+    margin-top: 30px;
+}
+
+.apresentacao {
+    background-color: #fff8dc;
+    border: 2px dotted #ffd700;
+    padding: 15px;
+    width: 60%;
+    margin: 20px auto;
+    border-radius: 10px;
+    font-size: 1.2em;
+}
+
+#profissao {
+    color: #8a2be2;
+    font-weight: bold;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.foto-perfil {
+    display: block;
+    margin: 30px auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #1e90ff;
+    object-fit: cover;
+}
+
+.hobbies {
+    color: #228b22;
+    font-size: 1.1em;
+    width: 50%;
+    margin: 0 auto 30px auto;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+.hobbies li {
+    margin-bottom: 8px;
+}
